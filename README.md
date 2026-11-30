@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./assets/banner-editor.svg" alt="poobes_kmutnb" />
+  <img width="100%" src="./assets/banner-snippet.svg" alt="poobes_kmutnb" />
 </p>
 
 <p align="center">
