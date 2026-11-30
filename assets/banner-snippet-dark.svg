@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="114" viewBox="0 0 1000 114">
+  <defs>
+    <clipPath id="box"><rect width="1000" height="114" rx="8"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#box)" font-family="Consolas, Menlo, 'Courier New', monospace" font-size="16">
+    <rect width="1000" height="114" fill="#0D1117"/>
+
+    <!-- striped rows -->
+    <rect x="0" y="12" width="1000" height="30" fill="#161B22"/>
+    <rect x="0" y="72" width="1000" height="30" fill="#161B22"/>
+
+    <!-- line numbers -->
+    <g fill="#6E7681" text-anchor="end" font-size="14">
+      <text x="34" y="32">1</text>
+      <text x="34" y="62">2</text>
+      <text x="34" y="92">3</text>
+    </g>
+    <line x1="48" y1="12" x2="48" y2="102" stroke="#30363D"/>
+
+    <!-- code -->
+    <text x="64" y="32"><tspan fill="#B9CA4A">function</tspan><tspan fill="#7AA6DA" dx="9">poobes_kmutnb</tspan><tspan fill="#C9D1D9" dx="9">() {</tspan></text>
+    <text x="64" y="62"><tspan fill="#7AA6DA">console</tspan><tspan fill="#C9D1D9">.log(</tspan><tspan fill="#70C0B1">'Hello World!'</tspan><tspan fill="#C9D1D9">);</tspan></text>
+    <text x="64" y="92" fill="#C9D1D9">}</text>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="113" rx="8" fill="none" stroke="#30363D"/>
+</svg>
