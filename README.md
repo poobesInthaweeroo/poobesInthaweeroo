@@ -1,89 +1,55 @@
-<!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=200&section=header&text=Hi,%20I'm%20Poobes%20👋&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Student%20Developer%20@%20KMUTNB&descAlignY=58&descSize=18" alt="header" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:6E40C9,100:00D9FF&height=260&section=header&text=POOBES&fontSize=80&fontColor=FFFFFF&fontAlign=50&fontAlignY=42&desc=Mobile%20%26%20Web%20Developer%20%E2%80%A2%20KMUTNB&descSize=20&descAlignY=64&animation=twinkling&stroke=00D9FF&strokeWidth=1" alt="header" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/poobesInthaweeroo">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7F5AF0&center=true&vCenter=true&width=520&lines=Mobile+App+Developer+📱;React+%26+React+Native+Enthusiast+⚛️;TypeScript+Lover+💙;Always+learning+something+new+🚀" alt="Typing SVG" />
+  <a href="https://github.com/poobesInthaweeroo?tab=followers"><img src="https://img.shields.io/github/followers/poobesInthaweeroo?label=FOLLOWERS&style=for-the-badge&logo=github&labelColor=0D1117&color=6E40C9" alt="followers" /></a>
+  <img src="https://komarev.com/ghpvc/?username=poobesInthaweeroo&label=PROFILE%20VIEWS&style=for-the-badge&color=00D9FF&labelColor=0D1117" alt="profile views" />
+</p>
+
+<br/>
+
+<h3 align="center">TECH STACK</h3>
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,python,html,css,react,vite,tailwind,nodejs,express,git,github,vscode,figma&perline=7&theme=dark" alt="tech stack" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=poobesInthaweeroo&label=Profile%20views&color=7F5AF0&style=flat" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/poobesInthaweeroo?label=Followers&style=flat&color=2CB67D" alt="followers" />
+  <img src="https://img.shields.io/badge/React_Native-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-0D1117?style=for-the-badge&logo=expo&logoColor=FFFFFF" alt="Expo" />
+  <img src="https://img.shields.io/badge/Axios-0D1117?style=for-the-badge&logo=axios&logoColor=A78BFA" alt="Axios" />
 </p>
 
----
+<br/>
 
-## 🙋‍♂️ About Me
-
-- 🎓 นักศึกษาที่ **มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ (KMUTNB)**
-- 📱 กำลังพัฒนา **Mobile App** ด้วย **React Native + Expo**
-- 🌐 ชอบสร้าง Web App ด้วย **React, Vite และ Tailwind CSS**
-- 🐍 เขียน **Python** และกำลังฝึกทำเกม
-- 🌱 กำลังเรียนรู้เพิ่มเติมเกี่ยวกับ Backend ด้วย **Node.js / Express**
-- 💬 Ask me about **TypeScript, React, React Native**
-
----
-
-## 🛠️ Tech Stack
+<h3 align="center">GITHUB STATS</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,html,css&theme=dark" alt="languages" /><br/>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express&theme=dark" alt="frameworks" /><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="tools" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=poobesInthaweeroo&theme=tokyonight" alt="stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=poobesInthaweeroo&theme=tokyonight" alt="languages" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
-  <img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white" alt="Axios" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Tech |
-| :-- | :-- | :-- |
-| 📝 [**mb-todos**](https://github.com/poobesInthaweeroo/mb-todos) | แอป To-do บนมือถือ | React Native · Expo · TS |
-| 🔄 [**mb-axioscrud**](https://github.com/poobesInthaweeroo/mb-axioscrud) | แอปมือถือ CRUD เชื่อมต่อ API ด้วย Axios | React Native · Axios · TS |
-| 🎵 [**iTunes**](https://github.com/poobesInthaweeroo/iTunes) | แอปมือถือค้นหาเพลงจาก iTunes API | React Native · TS |
-| 🎮 [**Cfe-gamepython**](https://github.com/poobesInthaweeroo/Cfe-gamepython) | โปรเจกต์เกมและบทเรียน Python | React · Vite · Tailwind |
-| ⚛️ [**react-summer**](https://github.com/poobesInthaweeroo/react-summer) | ฝึกเขียน React ช่วงซัมเมอร์ | React · JS |
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=poobesInthaweeroo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=poobesInthaweeroo&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+  <img width="98.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=poobesInthaweeroo&theme=tokyonight" alt="profile details" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=poobesInthaweeroo&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img width="98.5%" src="https://streak-stats.demolab.com?user=poobesInthaweeroo&theme=tokyonight&hide_border=true&background=1A1B27&ring=6E40C9&fire=00D9FF&currStreakLabel=00D9FF" alt="streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=poobesInthaweeroo&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
-</p>
-
----
-
-## 🐍 Contribution Snake
+<br/>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/poobesInthaweeroo/poobesInthaweeroo/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/poobesInthaweeroo/poobesInthaweeroo/output/github-snake.svg" />
-    <img alt="github contribution snake" src="https://raw.githubusercontent.com/poobesInthaweeroo/poobesInthaweeroo/output/github-snake.svg" />
+    <img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/poobesInthaweeroo/poobesInthaweeroo/output/github-snake.svg" />
   </picture>
 </p>
 
----
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2CB67D,100:7F5AF0&height=120&section=footer" alt="footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:6E40C9,100:0D1117&height=140&section=footer" alt="footer" />
 </p>
