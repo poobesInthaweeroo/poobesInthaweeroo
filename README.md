@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:6E40C9,100:00D9FF&height=260&section=header&text=POOBES&fontSize=80&fontColor=FFFFFF&fontAlign=50&fontAlignY=42&desc=Mobile%20%26%20Web%20Developer%20%E2%80%A2%20KMUTNB&descSize=20&descAlignY=64&animation=twinkling&stroke=00D9FF&strokeWidth=1" alt="header" />
+  <img width="100%" src="./assets/header.svg" alt="POOBES — Mobile & Web Developer // KMUTNB" />
 </p>
 
 <p align="center">
@@ -28,16 +28,12 @@
 <h3 align="center">GITHUB STATS</h3>
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=poobesInthaweeroo&theme=tokyonight" alt="stats" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=poobesInthaweeroo&theme=tokyonight" alt="languages" />
+  <img width="49%" src="https://raw.githubusercontent.com/poobesInthaweeroo/poobesInthaweeroo/output/stats.svg" alt="overview" />
+  <img width="49%" src="https://raw.githubusercontent.com/poobesInthaweeroo/poobesInthaweeroo/output/languages.svg" alt="top languages" />
 </p>
 
 <p align="center">
-  <img width="98.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=poobesInthaweeroo&theme=tokyonight" alt="profile details" />
-</p>
-
-<p align="center">
-  <img width="98.5%" src="https://streak-stats.demolab.com?user=poobesInthaweeroo&theme=tokyonight&hide_border=true&background=1A1B27&ring=6E40C9&fire=00D9FF&currStreakLabel=00D9FF" alt="streak" />
+  <img width="98.5%" src="https://raw.githubusercontent.com/poobesInthaweeroo/poobesInthaweeroo/output/activity.svg" alt="activity" />
 </p>
 
 <br/>
@@ -48,8 +44,4 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/poobesInthaweeroo/poobesInthaweeroo/output/github-snake.svg" />
     <img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/poobesInthaweeroo/poobesInthaweeroo/output/github-snake.svg" />
   </picture>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:6E40C9,100:0D1117&height=140&section=footer" alt="footer" />
 </p>
