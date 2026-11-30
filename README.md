@@ -9,22 +9,6 @@
 
 <br/>
 
-<h3 align="center">TECH STACK</h3>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,python,html,css,react,vite,tailwind,nodejs,express,git,github,vscode,figma&perline=7&theme=dark" alt="tech stack" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/React_Native-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Expo-0D1117?style=for-the-badge&logo=expo&logoColor=FFFFFF" alt="Expo" />
-  <img src="https://img.shields.io/badge/Axios-0D1117?style=for-the-badge&logo=axios&logoColor=A78BFA" alt="Axios" />
-</p>
-
-<br/>
-
 <h3 align="center">GITHUB STATS</h3>
 
 <p align="center">
