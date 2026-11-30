@@ -1,4 +1,4 @@
-name: Generate profile cards
+name: Generate contribution snake
 
 on:
   schedule:
@@ -15,17 +15,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-
-      - name: Generate stat cards
-        run: node scripts/generate-cards.mjs ${{ github.repository_owner }} dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
       - name: Generate snake SVGs
         uses: Platane/snk@v3
         with:

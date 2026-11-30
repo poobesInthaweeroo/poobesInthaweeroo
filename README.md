@@ -9,19 +9,6 @@
 
 <br/>
 
-<h3 align="center">GITHUB STATS</h3>
-
-<p align="center">
-  <img width="49%" src="https://raw.githubusercontent.com/poobesInthaweeroo/poobesInthaweeroo/output/stats.svg" alt="overview" />
-  <img width="49%" src="https://raw.githubusercontent.com/poobesInthaweeroo/poobesInthaweeroo/output/languages.svg" alt="top languages" />
-</p>
-
-<p align="center">
-  <img width="98.5%" src="https://raw.githubusercontent.com/poobesInthaweeroo/poobesInthaweeroo/output/activity.svg" alt="activity" />
-</p>
-
-<br/>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/poobesInthaweeroo/poobesInthaweeroo/output/github-snake-dark.svg" />
