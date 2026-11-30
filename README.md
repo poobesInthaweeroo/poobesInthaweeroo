@@ -1,5 +1,5 @@
-﻿<p align="center">
-  <img width="100%" src="./assets/banner-code.svg" alt="POOBES â€” Mobile & Web Developer // KMUTNB" />
+<p align="center">
+  <img width="100%" src="./assets/banner-code.svg" alt="poobes_kmutnb" />
 </p>
 
 <p align="center">
